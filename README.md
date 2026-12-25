@@ -1,4 +1,30 @@
-# GitHub Repository Bootstrap
+# EldercareCompass
+
+Eldercare operations workspace for coordinating care plans, medication and vital records, caregiver shifts, handovers, incidents, nutrition, sleep, and family communication under clinical oversight.
+
+EldercareCompass is a provisional working identity; it is not trademark-cleared and no external identifier is reserved.
+
+## Product overview
+
+The concept focuses on care-facility coordination and continuity across people and shifts. It supports authorized staff with operational context and handovers; it does not replace clinical judgment, emergency response, or authoritative clinical record systems.
+
+## Product documentation
+
+- [Product Overview](docs/product-overview.md)
+- [Product Scope](docs/product-scope.md)
+- [Competitive Landscape](docs/competitive-landscape.md)
+- [Naming and Brand](docs/naming-and-brand.md)
+- [Discovery and Validation](docs/discovery-and-validation.md)
+- [Documentation Index](docs/README.md)
+
+## Current product status
+
+This repository records a product concept and discovery context. Clinical effectiveness, regulatory compliance, customer validation, and production readiness have not been established. Architecture, integrations, storage, deployment, and release decisions remain open.
+
+## Repository engineering baseline
+
+The sections below preserve the existing repository-template, adoption, and agent-governance guidance used by this repository.
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
